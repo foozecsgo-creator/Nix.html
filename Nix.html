@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nix Custom Guitars</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0F2F26;
+    color: #ffffff;
+    text-align: center;
+  }
+  header {
+    background-color: #0B3D2E;
+    padding: 25px 10px;
+  }
+  header h1 {
+    margin: 0;
+    color: #3FAF85;
+  }
+  .guitar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+  .guitar-card {
+    background-color: #145C43;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  }
+  .guitar-card img {
+    max-width: 90%;
+    border-radius: 10px;
+  }
+  .guitar-name {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+  }
+  .guitar-price {
+    margin-bottom: 5px;
+  }
+  .guitar-status {
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  .available { color: #00FF99; }
+  .sold { color: #FF5555; }
+  .contact-btn {
+    background-color: #3FAF85;
+    color: #0F2F26;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+  }
+  .contact-btn:hover {
+    opacity: 0.9;
+  }
+  footer {
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+    color: #99CC99;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Nix Custom Guitars</h1>
+</header>
+
+<div class="guitar-list">
+
+  <div class="guitar-card">
+    <img src="https://via.placeholder.com/300x150" alt="Aria Pro II JS">
+    <div class="guitar-name">Aria Pro II JS Series</div>
+    <div class="guitar-price">450€</div>
+    <div class="guitar-status available">Disponível</div>
+    <a class="contact-btn" href="https://wa.me/351912345678" target="_blank">Contactar WhatsApp</a>
+  </div>
+
+  <div class="guitar-card">
+    <img src="https://via.placeholder.com/300x150" alt="Telecaster Zombie">
+    <div class="guitar-name">Telecaster Zombie</div>
+    <div class="guitar-price">500€</div>
